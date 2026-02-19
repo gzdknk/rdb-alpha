@@ -208,3 +208,4 @@ cd fonts
 ls --color=auto
 cd ..
 rm -r fonts
+ls --color=auto
