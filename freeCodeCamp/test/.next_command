@@ -167,3 +167,15 @@ mv header.png client/assets/images
 find
 find -name header.png
 find -name footer.jpeg
+cd images
+footer.jpeg ..
+mv footer.jpeg ..
+cd ..
+mv footer client/assets/images
+mv footer.jpeg client/assets/images
+mv footer.jpeg images
+ls --color=auto
+cd images
+touch footer.jpeg
+cd ..
+mv images/footer.jpeg client/assets/images
