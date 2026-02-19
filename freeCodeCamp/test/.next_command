@@ -203,3 +203,8 @@ touch client/assets/fonts/lato-bold.ttf
 touch client/assets/fonts/lato-light.ttf
 find
 rm --help
+ls --color=auto
+cd fonts
+ls --color=auto
+cd ..
+rm -r fonts
