@@ -130,3 +130,10 @@ mv menlo.otf fonts
 find
 mkdir client
 mkdir client/src
+touch client/src/index.html
+cd client/src
+ls --color=auto
+rm index.html
+cd ..
+cd ..
+mv index.html client/src
